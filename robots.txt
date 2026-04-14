@@ -1,0 +1,10 @@
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://hkpropertyhub.com/sitemap.xml
